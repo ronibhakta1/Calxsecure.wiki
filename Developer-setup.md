@@ -1,5 +1,4 @@
-# Developer setup
-Calxsecure is a full-stack monorepo project built with:
+# Calxsecure is a full-stack monorepo project built with:
 Prisma + PostgreSQL for database management
 Recoil for state management
 Reusable React UI components for consistent design
