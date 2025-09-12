@@ -31,4 +31,4 @@ Update DATABASE_URL with your Postgres connection string.
 `npx prisma db seed`
 
 6. Run the Apps from root folder
-npm run dev
+`npm run dev`
