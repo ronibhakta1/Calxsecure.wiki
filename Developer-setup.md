@@ -14,7 +14,7 @@ The repo demonstrates a secure and scalable setup for modern applications.
 
 3. Set Up PostgreSQL
 Using Docker:
-docker run -e POSTGRES_PASSWORD=mysecretpassword -d -p 5432:5432 postgres
+`docker run -e POSTGRES_PASSWORD=mysecretpassword -d -p 5432:5432 postgres`
 Or use a managed provider like Neon.tech.
 
 4. Configure Environment Variables
